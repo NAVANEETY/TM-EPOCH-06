@@ -1,0 +1,485 @@
+[0.121s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'tm_epoch_description']
+[0.121s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['tm_epoch_description'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7db658f92390>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7db658f91f70>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7db658f91f70>>, mixin_verb=('build',))
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.160s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/navaneet/TM-EPOCH-06'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.160s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.186s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'ignore_ament_install'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extensions ['colcon_pkg']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'colcon_pkg'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extensions ['colcon_meta']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'colcon_meta'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extensions ['ros']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'ros'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extensions ['cmake', 'python']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'cmake'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'python'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extensions ['python_setup_py']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup) by extension 'python_setup_py'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extensions ['ignore', 'ignore_ament_install']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'ignore'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'ignore_ament_install'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extensions ['colcon_pkg']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'colcon_pkg'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extensions ['colcon_meta']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'colcon_meta'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extensions ['ros']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'ros'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extensions ['cmake', 'python']
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'cmake'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'python'
+[0.189s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extensions ['python_setup_py']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/config) by extension 'python_setup_py'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'ignore_ament_install'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extensions ['colcon_pkg']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'colcon_pkg'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extensions ['colcon_meta']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'colcon_meta'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extensions ['ros']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'ros'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extensions ['cmake', 'python']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'cmake'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'python'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extensions ['python_setup_py']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_bringup/launch) by extension 'python_setup_py'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extensions ['ignore', 'ignore_ament_install']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'ignore'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'ignore_ament_install'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extensions ['colcon_pkg']
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'colcon_pkg'
+[0.190s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extensions ['colcon_meta']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'colcon_meta'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extensions ['ros']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'ros'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extensions ['cmake', 'python']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'cmake'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'python'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extensions ['python_setup_py']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control) by extension 'python_setup_py'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extensions ['ignore', 'ignore_ament_install']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'ignore'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'ignore_ament_install'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extensions ['colcon_pkg']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'colcon_pkg'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extensions ['colcon_meta']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'colcon_meta'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extensions ['ros']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'ros'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extensions ['cmake', 'python']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'cmake'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'python'
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extensions ['python_setup_py']
+[0.191s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/config) by extension 'python_setup_py'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'ignore'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'ignore_ament_install'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extensions ['colcon_pkg']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'colcon_pkg'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extensions ['colcon_meta']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'colcon_meta'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extensions ['ros']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'ros'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extensions ['cmake', 'python']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'cmake'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'python'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extensions ['python_setup_py']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/launch) by extension 'python_setup_py'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extensions ['ignore', 'ignore_ament_install']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'ignore'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'ignore_ament_install'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extensions ['colcon_pkg']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'colcon_pkg'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extensions ['colcon_meta']
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'colcon_meta'
+[0.192s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'python'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extensions ['python_setup_py']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_control/tm_epoch_control) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extensions ['ignore', 'ignore_ament_install']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'ignore'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'ignore_ament_install'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extensions ['colcon_pkg']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'colcon_pkg'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extensions ['colcon_meta']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'colcon_meta'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extensions ['ros']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'ros'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extensions ['cmake', 'python']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'cmake'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'python'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extensions ['python_setup_py']
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard) by extension 'python_setup_py'
+[0.193s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'ros'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extensions ['cmake', 'python']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'cmake'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'python'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extensions ['python_setup_py']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/config) by extension 'python_setup_py'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'ignore_ament_install'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extensions ['colcon_pkg']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'colcon_pkg'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extensions ['colcon_meta']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'colcon_meta'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extensions ['ros']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/launch) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_dashboard/tm_epoch_dashboard) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_description) by extension 'ros'
+[0.198s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tm_epoch_description' with type 'ros.ament_cmake' and name 'tm_epoch_description'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extensions ['ignore', 'ignore_ament_install']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'ignore'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'ignore_ament_install'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extensions ['colcon_pkg']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'colcon_pkg'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extensions ['colcon_meta']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'colcon_meta'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extensions ['ros']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'ros'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extensions ['cmake', 'python']
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'cmake'
+[0.198s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'python'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extensions ['python_setup_py']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning) by extension 'python_setup_py'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extensions ['colcon_pkg']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'colcon_pkg'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extensions ['colcon_meta']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'colcon_meta'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extensions ['ros']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'ros'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extensions ['cmake', 'python']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'cmake'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'python'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extensions ['python_setup_py']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/config) by extension 'python_setup_py'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'ignore'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'ignore_ament_install'
+[0.199s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extensions ['python_setup_py']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/launch) by extension 'python_setup_py'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extensions ['ignore', 'ignore_ament_install']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'ignore'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'ignore_ament_install'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extensions ['colcon_pkg']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'colcon_pkg'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extensions ['colcon_meta']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'colcon_meta'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extensions ['ros']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'ros'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extensions ['cmake', 'python']
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'cmake'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'python'
+[0.200s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_motion_planning/tm_epoch_motion_planning) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extensions ['colcon_meta']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'colcon_meta'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extensions ['ros']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'ros'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extensions ['cmake', 'python']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'cmake'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'python'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extensions ['python_setup_py']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception) by extension 'python_setup_py'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extensions ['ignore', 'ignore_ament_install']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'ignore'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'ignore_ament_install'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extensions ['colcon_pkg']
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'colcon_pkg'
+[0.201s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/config) by extension 'python_setup_py'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'ignore'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'ignore_ament_install'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extensions ['colcon_pkg']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'colcon_pkg'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extensions ['colcon_meta']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'colcon_meta'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extensions ['ros']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'ros'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extensions ['cmake', 'python']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'cmake'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'python'
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extensions ['python_setup_py']
+[0.202s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/launch) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'ros'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extensions ['cmake', 'python']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'cmake'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'python'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extensions ['python_setup_py']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_perception/tm_epoch_perception) by extension 'python_setup_py'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_simulation) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tm_epoch_simulation' with type 'ros.ament_cmake' and name 'tm_epoch_simulation'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'ros'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extensions ['cmake', 'python']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'cmake'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'python'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extensions ['python_setup_py']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/config) by extension 'python_setup_py'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/launch) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'ros'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extensions ['cmake', 'python']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'cmake'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'python'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extensions ['python_setup_py']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/tm_epoch_task_planning/tm_epoch_task_planning) by extension 'python_setup_py'
+[0.206s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.207s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.207s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.207s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.207s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.224s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tm_epoch_simulation' in 'src/tm_epoch_simulation'
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.226s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/navaneet/TM-EPOCH-06/install
+[0.226s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/navaneet/ros2_ws2/install
+[0.226s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/navaneet/ros2_ws/install
+[0.228s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 323 installed packages in /opt/ros/jazzy
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.281s] WARNING:colcon.colcon_core.package_selection:Some selected packages are already built in one or more underlay workspaces:
+	'tm_epoch_description' is in: /home/navaneet/TM-EPOCH-06/install/tm_epoch_description
+If a package in a merged underlay workspace is overridden and it installs headers, then all packages in the overlay must sort their include directories by workspace order. Failure to do so may result in build failures or undefined behavior at run time.
+If the overridden package is used by another package in any underlay, then the overriding package in the overlay must be API and ABI compatible or undefined behavior at run time may occur.
+
+If you understand the risks and want to override a package anyways, add the following to the command line:
+	--allow-overriding tm_epoch_description
+
+This may be promoted to an error in a future release of colcon-override-check.
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'cmake_target' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.282s] Level 5:colcon.colcon_core.verb:set package 'tm_epoch_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.283s] DEBUG:colcon.colcon_core.verb:Building package 'tm_epoch_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description', 'merge_install': False, 'path': '/home/navaneet/TM-EPOCH-06/src/tm_epoch_description', 'symlink_install': False, 'test_result_base': None}
+[0.283s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.284s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.284s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/navaneet/TM-EPOCH-06/src/tm_epoch_description' with build type 'ament_cmake'
+[0.284s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/navaneet/TM-EPOCH-06/src/tm_epoch_description'
+[0.286s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.287s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.287s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.298s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/navaneet/ros2_ws/install/my_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/navaneet/TM-EPOCH-06/src/tm_epoch_description -DCMAKE_INSTALL_PREFIX=/home/navaneet/TM-EPOCH-06/install/tm_epoch_description
+[0.645s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/navaneet/ros2_ws/install/my_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/navaneet/TM-EPOCH-06/src/tm_epoch_description -DCMAKE_INSTALL_PREFIX=/home/navaneet/TM-EPOCH-06/install/tm_epoch_description
+[0.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/navaneet/ros2_ws/install/my_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/navaneet/TM-EPOCH-06/build/tm_epoch_description -- -j8 -l8
+[0.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/navaneet/ros2_ws/install/my_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/navaneet/TM-EPOCH-06/build/tm_epoch_description -- -j8 -l8
+[0.693s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/navaneet/ros2_ws/install/my_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/navaneet/TM-EPOCH-06/build/tm_epoch_description
+[0.716s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_epoch_description)
+[0.717s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/navaneet/TM-EPOCH-06/build/tm_epoch_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/navaneet/ros2_ws/install/my_py_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/navaneet/TM-EPOCH-06/build/tm_epoch_description
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description' for CMake module files
+[0.720s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description' for CMake config files
+[0.720s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_epoch_description', 'cmake_prefix_path')
+[0.721s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/hook/cmake_prefix_path.ps1'
+[0.721s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/hook/cmake_prefix_path.dsv'
+[0.722s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/hook/cmake_prefix_path.sh'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/bin'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/lib/pkgconfig/tm_epoch_description.pc'
+[0.723s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/lib/python3.12/site-packages'
+[0.724s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/bin'
+[0.724s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.ps1'
+[0.726s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.dsv'
+[0.726s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.sh'
+[0.727s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.bash'
+[0.728s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.zsh'
+[0.729s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/colcon-core/packages/tm_epoch_description)
+[0.729s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tm_epoch_description)
+[0.729s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description' for CMake module files
+[0.730s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description' for CMake config files
+[0.730s] Level 1:colcon.colcon_core.shell:create_environment_hook('tm_epoch_description', 'cmake_prefix_path')
+[0.731s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/hook/cmake_prefix_path.ps1'
+[0.731s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/hook/cmake_prefix_path.dsv'
+[0.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/hook/cmake_prefix_path.sh'
+[0.732s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/bin'
+[0.732s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/lib/pkgconfig/tm_epoch_description.pc'
+[0.733s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/lib/python3.12/site-packages'
+[0.733s] Level 1:colcon.colcon_core.environment:checking '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/bin'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.ps1'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.dsv'
+[0.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.sh'
+[0.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.bash'
+[0.736s] INFO:colcon.colcon_core.shell:Creating package script '/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/tm_epoch_description/package.zsh'
+[0.737s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/navaneet/TM-EPOCH-06/install/tm_epoch_description/share/colcon-core/packages/tm_epoch_description)
+[0.737s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.737s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.737s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.737s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.745s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.745s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.745s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.760s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.760s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/navaneet/TM-EPOCH-06/install/local_setup.ps1'
+[0.761s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/navaneet/TM-EPOCH-06/install/_local_setup_util_ps1.py'
+[0.762s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/navaneet/TM-EPOCH-06/install/setup.ps1'
+[0.763s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/navaneet/TM-EPOCH-06/install/local_setup.sh'
+[0.764s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/navaneet/TM-EPOCH-06/install/_local_setup_util_sh.py'
+[0.765s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/navaneet/TM-EPOCH-06/install/setup.sh'
+[0.767s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/navaneet/TM-EPOCH-06/install/local_setup.bash'
+[0.767s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/navaneet/TM-EPOCH-06/install/setup.bash'
+[0.768s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/navaneet/TM-EPOCH-06/install/local_setup.zsh'
+[0.769s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/navaneet/TM-EPOCH-06/install/setup.zsh'
