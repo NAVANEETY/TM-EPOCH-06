@@ -1,27 +1,34 @@
-TM-EPOCH-06
+# TM-EPOCH-06
 
 A ROS 2-based robotic arm project using the Unitree D1-550 model. The project focuses on simulation, joint control, perception and motion planning.
 
-Installation
+## Installation
 
+```bash
 git clone https://github.com/NAVANEETY/TM-EPOCH-06.git
 cd TM-EPOCH-06
 
 colcon build --symlink-install
 source install/setup.bash
+```
 
-Run Gazebo Simulation
+## Run Gazebo Simulation
 
+```bash
 ros2 launch tm_epoch_simulation spawn_tm_epoch.launch.py
+```
 
-Run RViz
+## Run RViz
 
+```bash
 ros2 launch tm_epoch_description display.launch.py
+```
 
 Use the Joint State Publisher GUI to move the robot joints in RViz.
 
-Project Structure
+## Project Structure
 
+```text
 src/
 ├── tm_epoch_bringup/
 ├── tm_epoch_control/
@@ -31,7 +38,8 @@ src/
 ├── tm_epoch_perception/
 ├── tm_epoch_simulation/
 └── tm_epoch_task_planning/
+```
 
-Status
+## Status
 
 Under active development.
