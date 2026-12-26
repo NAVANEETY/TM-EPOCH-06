@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="tm_epoch">
+
+<xacro:include filename="$(find tm_epoch_description)/urdf/tm_epoch.urdf"/>
+
+</robot>
