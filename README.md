@@ -23,8 +23,13 @@ ros2 launch tm_epoch_simulation spawn_tm_epoch.launch.py
 ```bash
 ros2 launch tm_epoch_description display.launch.py
 ```
-
 Use the Joint State Publisher GUI to move the robot joints in RViz.
+
+## Move the Joints from Terminal
+
+```bash
+ros2 action send_goal /joint_trajectory_controller/follow_joint_trajectory control_msgs/action/FollowJointTrajectory "{trajectory: {joint_names: ['Joint3'], points: [{positions: [0.0], time_from_start: {sec: 3}}]}}"
+```
 
 ## Project Structure
 
