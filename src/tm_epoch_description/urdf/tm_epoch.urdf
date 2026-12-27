@@ -504,7 +504,6 @@
       effort="15"
       velocity="0.02" />
   </joint>
-    <!-- Camera assembly mounted on the wrist -->
 
   <link name="camera_link">
 
@@ -532,8 +531,6 @@
         <color rgba="0.08 0.08 0.08 1.0"/>
       </material>
     </visual>
-
-    <!-- Collision geometry -->
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0"/>
       <geometry>
@@ -552,7 +549,7 @@
     <origin xyz="0.025 0 0.057" rpy="0 0 1.57"/>
 
   </joint>
-    <!-- Anchor TM-EPOCH to the Gazebo world -->
+ 
   <link name="world"/>
 
   <joint name="world_to_base" type="fixed">
@@ -590,5 +587,64 @@
 
       </sensor>
 
+  </gazebo>
+  <ros2_control name="GazeboSimSystem" type="system">
+    <hardware>
+      <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+    </hardware>
+
+    <joint name="Joint1">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint2">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint3">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint4">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint5">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint6">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint_L">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+
+    <joint name="Joint_R">
+      <command_interface name="position"/>
+      <state_interface name="position"/>
+      <state_interface name="velocity"/>
+    </joint>
+  </ros2_control>
+  <gazebo>
+    <plugin filename="libgz_ros2_control-system.so"
+            name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>$(find tm_epoch_simulation)/config/controllers.yaml</parameters>
+    </plugin>
   </gazebo>
 </robot>

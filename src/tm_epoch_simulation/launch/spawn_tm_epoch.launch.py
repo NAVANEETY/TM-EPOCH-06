@@ -55,7 +55,7 @@ def generate_launch_description():
         }.items()
     )
 
-    # Spawn robot
+    # Spawning robotic arm in Gazebo
     spawn_robot = Node(
         package='ros_gz_sim',
         executable='create',
@@ -88,14 +88,31 @@ def generate_launch_description():
     arguments=['/tm_epoch/camera/image'],
     output='screen'
     )  
-
+    joint_state_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        arguments=['joint_state_broadcaster'],
+        output='screen'
+    )
+    trajectory_controller_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        arguments=['joint_trajectory_controller'],
+        output='screen'
+    )
+    gripper_controller_spawner = Node(
+        package='controller_manager',
+        executable='spawner',
+        arguments=['gripper_controller'],
+        output='screen'
+    )
     return LaunchDescription([
         gazebo_resource_path,
         gazebo,
         robot_state_publisher,
         TimerAction(
             period=5.0,
-            actions=[spawn_robot]
+            actions=[spawn_robot,joint_state_spawner,trajectory_controller_spawner,gripper_controller_spawner]
         ),
         camera_bridge
     ])
